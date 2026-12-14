@@ -8,6 +8,9 @@
 I am Jericho Mataro Martin, a newbie in tech with a growing interest in coding and database management. While I still have a lot to learn, I am genuinely willing to learn, take on challenges, and craft clean, practical solutions as I continue growing through the BS Information Technology program.
 
 ### 🎓 Education
+* **Bachelor of Science in Information Technology**
+  Quezon City University
+  *2024 - 2025*
 * **Bachelor of Science in Information Technology**  
   New Era University  
   *2025 – Present*
@@ -24,5 +27,4 @@ I am Jericho Mataro Martin, a newbie in tech with a growing interest in coding a
 * **Tools:** HTML, Basic Java, Basic javascript
 
 ### 📫 You may reach me at:
-* **LinkedIn:** [Jericho Martin](PASTE_YOUR_LINKEDIN_PROFILE_LINK_HERE)
 * **Email:** martinjericho73@gmail.com
